@@ -10,7 +10,7 @@ Sections:
 1. Use Cases
 1. Use Case Diagram
 1. Sequence Diagrams
-1.1. New/Existing user can authenticate themselves to the site
+1.1 New/Existing user can authenticate themselves to the site
 1.1. Researcher can create a Wellness Survey
 1.1. Wellness Participate/Research Participant can fill out a Wellness Survey
 1.1. Add VWS Wellness Individual Researcher/Participant Updates
