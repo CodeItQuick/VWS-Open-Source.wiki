@@ -10,15 +10,15 @@ Sections:
 1. Use Cases
 1. Use Case Diagram
 1. Sequence Diagrams
-1.1 New/Existing user can authenticate themselves to the site
-1.1. Researcher can create a Wellness Survey
-1.1. Wellness Participate/Research Participant can fill out a Wellness Survey
-1.1. Add VWS Wellness Individual Researcher/Participant Updates
-1.1. Wellness Participant/Researcher Participant can upload Wellness/Application Data
-1.1. A User can operate the Research Tools	
-1.1. A Participant Can Create/Edit a New/Existing User or An Admin can Create/Edit Researcher
-1.1. A Researcher Can View a Researcher Report or Admin can view Researcher’s Reports
-1.1. A participant/researcher can send/reply to a direct message on forum/chat
+* New/Existing user can authenticate themselves to the site
+* Researcher can create a Wellness Survey
+* Wellness Participate/Research Participant can fill out a Wellness Survey
+* Add VWS Wellness Individual Researcher/Participant Updates
+* Wellness Participant/Researcher Participant can upload Wellness/Application Data
+* A User can operate the Research Tools	
+* A Participant Can Create/Edit a New/Existing User or An Admin can Create/Edit Researcher
+* A Researcher Can View a Researcher Report or Admin can view Researcher’s Reports
+* A participant/researcher can send/reply to a direct message on forum/chat
 1. Features
 1. Delivery
 1. Dependency Chart
