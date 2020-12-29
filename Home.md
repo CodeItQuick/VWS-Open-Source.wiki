@@ -1,4 +1,4 @@
-Welcome to the Virtual Wellness System Wiki.
+# Virtual Wellness System Wiki
 
 Sections:
 1. Overview
